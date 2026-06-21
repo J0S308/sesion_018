@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬Buscador de Peliculas</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="main">
+        <h1>🎬Buscador de Peliculas</h1>
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Ejemplo: Interstellar, Inception..." autocomplete="off">
+                <button id="search-btn">Buscar</button>
+            </div>
+            <div class="filters">
+                <input type="text" id="year-filter" placeholder="Año" autocomplete="off">
+                <select name="type-filter" id="type-filter">
+                    <option value="">Todas</option>
+                    <option value="movie">Pelicula</option>
+                    <option value="series">Serie</option>
+                    <option value="episode">Episodio</option>
+                </select>
+            </div>
+            <div id="loading" class="loading hidden">Cargando...</div>
+            <div id="results" class="results-grid"></div>
+            <div id="pagination" class="pagination"></div>
+            <script src="main.js"></script>
+            <script src="animations.js"></script>
+        </div>
+    </div>  
+</body>
+</html>

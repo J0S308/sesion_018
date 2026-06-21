@@ -1,0 +1,7 @@
+Notas:
+
+1- Este proyecto fue de practica, para aplicar las cosas que habia aprendido sobre consumo de APIs, lo unico nuevo que aprendi
+fue a usar la funcion encodeURIComponent(x), que sirve para codificar caracteres especiales que puedan hacer interferencia con la
+estructra de la url: Ej: "?", "=", "/", "\". Esta funcion puede ser util para contruir url para el consumo de APIs y enviar peticiones
+GET.
+
